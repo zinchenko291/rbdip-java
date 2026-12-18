@@ -1,4 +1,4 @@
-package com.rbdip.bookstore.order;
+package com.rbdip.bookstore.order.entities;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
